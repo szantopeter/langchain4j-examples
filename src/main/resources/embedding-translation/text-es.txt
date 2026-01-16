@@ -1,0 +1,21 @@
+manzana
+correr
+hermoso
+computadora
+música
+rápidamente
+amigo
+ciudad
+aprender
+feliz
+La manzana cayó del árbol.
+A ella le gusta correr cada mañana.
+Hoy es un día hermoso.
+Él compró una computadora nueva.
+La música me hace sentir bien.
+Terminó su trabajo rápidamente.
+Mi amigo vive en Londres.
+La ciudad está muy ocupada por la noche.
+Quiero aprender un nuevo idioma.
+Ella está feliz con sus resultados.
+

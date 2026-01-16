@@ -1,0 +1,271 @@
+Díjak
+Personal Fees (Standard)
+
+Előzmények
+This version of terms will apply from 28 August 2024 except where indicated otherwise. Please click here to see the previous terms that apply until 28 August 2024.
+
+Subscription
+Subscription fee
+0 Ft.
+
+
+Add money
+Add money
+Stored card: free. However, if you add money with a card that has not been issued within the EEA (e.g. a US-based card) or you add money with a commercial card then we may charge a small fee just to cover our costs.
+Bank transfer: free.
+Paysafe cash top-up: 2.5 % per transaction. Limits apply. Please see the limits here.
+
+
+Card
+First Revolut Card
+0 Ft (but a delivery fee applies. You can see this fee that may apply here).
+Replacement Revolut Cards
+€6 per replacement (but a delivery fee applies. You can see this fee that may apply here).
+Custom Card (design your own card in the Revolut App)
+Custom Cards are only available for Plus, Premium and Metal plan users and this feature is subject to card stock availability.
+Special Edition Card
+Price per card varies depending on the edition (a delivery fee applies). If you need to replace a Special Edition Card and the card is still on offer, you will need to pay the same fee again.
+
+
+Revolut Pro Card
+If you have a Revolut Pro account and order a Revolut Pro card, we’ll show you what fee applies for the card before you order your card in the Revolut app (a delivery fee also applies - we’ll tell you what fee applies before you order your card in the App). You can also see this fee here. Your Pro card does not count towards the card limit on your Personal plan.
+
+
+Delivery Charge for Revolut Cards
+We’ll show you what fee applies for standard or express delivery before you order your card in the Revolut app. The delivery charge may vary depending on where you are sending the card. You can also see this fee that may apply here
+Virtual Revolut Cards
+0 Ft.
+
+
+Spend
+ATM Withdrawals
+Withdrawals up to 75 000 Ft per rolling month are free. Anything over the above limits is charged at 2% of value of ATM Withdrawal.
+
+
+Send
+This page sets out the payments you can send for free on a Standard plan, and the fees you will pay for any other payments. If a fee applies, we’ll let you know in the Revolut app before you make the payment.
+
+Instant Transfers to other Revolut Users
+0 Ft. This means any Instant Transfer to any Revolut user, globally.
+Local payments
+0 Ft. This means payments in your base currency that are sent to an account in your country.
+Cross-border EUR payments within the SEPA region
+0 Ft. This means payments in euros that are sent to an account outside your country but inside the Single Euro Payments Area (known as "SEPA"). For Swedish customers, this also includes the same payments when made in Swedish krona. For Romanian customers, this also includes the same payments when made in Romanian leu.
+Cross-border payments outside the SEPA region
+Your first is 0 Ft, then 150 Ft each.This means any other payments not covered above to non-Revolut accounts that are outside your country and not via SWIFT
+Payments sent via SWIFT
+1000 Ft if the payment is in US dollars or 2000 Ft if it is in another currency. This means any payment where you send a payment to a country which is not in the national currency of that country. We'll let you know in the Revolut app if any charges apply, before you make the transfer.
+Pay All Fees feature
+When you make an international payment, intermediary banks may deduct fees from the amount you sent. Our “Pay All Fees” feature allows you to pay a flat upfront fee which guarantees that the recipient receives the full amount. This will be charged instead of the standard international payment fee.
+The amount of the fee depends on your base currency. It can change from time to time, but you will always see the current fee in the app before you agree to the transfer. You can see our current fees and the routes where this feature is available on our pricing page here.
+Card transfers
+A fee applies for card transfers.
+
+This means payment directed to a supported non-Revolut card number, made using the Revolut app. This fee will be calculated in real time and shown to you in the app before you confirm the payment. You can also see our live fees here. The exact fee will depend on the transaction itself (for example, on how much you are sending and where to).
+Exchange
+Whenever you make an exchange using Revolut within your plan’s exchange limit:
+
+You get the Revolut exchange rate;
+We add an exchange fee (if one applies); and
+Where possible, we will tell you the total cost before you make the exchange.
+
+
+This pricing applies to exchanges in money currencies. We’ve explained it in more detail below.
+
+
+
+The only time you will pay more is if you exceed your plan’s exchange limit. If you exceed this limit, you will be charged a fair usage fee on the additional amount. These limits are:
+
+Standard: Exchange limit of 350,000 Ft per month. Fair usage fee of 1% applies to any additional exchange.
+Plus: Exchange limit of 1050,000 Ft per month. Fair usage fee of 0.5% applies to any additional exchange.
+Premium, Metal and Ultra: No exchange limit. No fair usage fee.
+
+
+Where possible, the rate, any fee and the total cost will be shown to you in the app before you make an exchange. You’ll be able to take a look, compare it against our competitors, and decide if you like the total cost or not - we think you will like it. The only exception, where it is not possible to show you the total cost in advance, is when you make a card purchase that requires an exchange to take place in real time (for example, you make a purchase in USD, but you do not have an USD balance, meaning we need to perform the conversion in real time for you). However, after the transaction, you will be able to view the breakdown of the total cost within the app.
+
+
+
+Exchanging money currencies
+Whenever you make a money currency exchange using Revolut, we use our Revolut exchange rate, add a fee (if one applies), and where possible show you the total cost.
+
+
+
+We use our own Revolut exchange rate for money currency exchanges. This rate is set by us. It is a variable exchange rate and is constantly changing. This means that the money currency buy and sell rates are determined based on data feeds from a range of independent sources, as well as the amount of the transaction. You can view the currency exchange rate on our website or in-app.
+
+Exchange rates will be the same whether it's done as an in-app exchange, an exchange for a transfer, or an exchange for a payment.
+
+The fee we charge (if one applies) is an exchange fee. This is a variable fee (which means it is constantly changing) depending on the parameters of your exchange (like what you are exchanging and when). You can see what this fee is in the app. No fees apply if you make a money currency exchange on weekdays (between 6pm New York time on Sunday and 5pm New York time on Friday) and you are within your plan's exchange limit. If you make an exchange on weekends (between 5pm New York time on Friday and 6pm New York time on Sunday) a 1% fee applies. This fee is applied regardless of your plan.
+
+You can also see what this fee is in the app.
+
+
+
+Please see our FAQs for more information about the money currency exchange, Revolut exchange rate and exchange fee.
+
+
+
+Revolut Pro Account
+If you have a Revolut Pro account, the below fees apply in relation to your use of your Revolut Pro account and any services available to you as a Revolut Pro customer like the payment processing product. Please see the Revolut Pro Account terms (which we call the “Pro Terms”) and the Payment Processing Services Agreement (which we call the “Payment Processing Terms”) for more information about the services these fees relate to.
+
+Revolut Pro Payment Processing Fees
+
+If you use our payment processing product as a Revolut Pro customer, the below fees will apply to your use of those services. Please see the Payment Processing Terms for more information on the services which these fees relate to, and our approach to blending fees.
+
+The following fees will apply (we call these the “Revolut Pro Payment Processing Fees”):
+
+2.5% for online payments,
+and 1.5% for offline payments using the Card Reader.
+
+
+Merchant Chargebacks
+
+If one of your customers disputes a transaction, they can raise a 'chargeback' request. For example, they may do so if they allege a transaction was fraudulent or a product was counterfeit or not delivered. If the chargeback is successful, the transaction will be refunded, but you’ll be charged a chargeback fee. The chargeback fee depends on the currency of the original transaction, as set out below. You may be able to challenge the chargeback request.
+
+There is more information about disputes and chargebacks in our Payment Processing Services Agreement.
+
+The amount of the chargeback fee depends on the currency of the original transaction. If you provide evidence that the transaction has been legitimate and you delivered products or services according to the agreement with the customer, the issuer bank might revert the chargeback and you will also get the chargeback fee reverted back to your Revolut Pro account.
+
+Please see the details about chargeback fee amounts below:
+
+AED
+
+70
+
+AUD
+
+30
+
+BGN
+
+35
+
+CAD
+
+25
+
+CHF
+
+20
+
+CZK
+
+470
+
+DKK
+
+130
+
+EUR
+
+15
+
+GBP
+
+15
+
+HKD
+
+150
+
+HRK
+
+130
+
+HUF
+
+6000
+
+ILS
+
+70
+
+JPY
+
+2000
+
+MXN
+
+450
+
+NOK
+
+200
+
+NZD
+
+30
+
+PLN
+
+80
+
+QAR
+
+70
+
+RON
+
+85
+
+RUB
+
+1400
+
+SAR
+
+70
+
+SEK
+
+200
+
+SGD
+
+30
+
+THB
+
+600
+
+TRY
+
+130
+
+USD
+
+20
+
+ZAR
+
+350
+
+
+
+To view this in the regulator's standardised format please click here.
+
+A glossary of the terms used in this document is available free of charge.
+
+Cryptocurrency & Precious Metals fees
+This page shows the fees for the services provided to you by us, Revolut Payments UAB. The Cryptocurrency and Precious Metals products are offered by our UK company, Revolut Ltd. You can see these fees here (scroll down to the bottom of the page).
+
+© 2025 Revolut Bank UAB
+
+Ha tájékoztatást szeretnél kapni arról, hogy a Revolut melyik cége biztosít neked szolgáltatásokat, kattints ide. Ha bármilyen más kérdésed van, keress minket a Revolut appban, az alkalmazáson belüli csevegésen keresztül. A Revolut Bank UAB egy, a Litván Köztársaságban alapított bank, székhelye: Konstitucijos ave. 21B, Vilnius, 08130, Litván Köztársaság, regisztrációs száma: 304580906, FI-kódja: 70700. A Revolut Bank UAB az Európai Központi Bank engedélyével és a Litván Nemzeti Bank felügyelete alatt működik. A Revolut Bank UAB hitel-, fizetési, folyószámla- és látra szóló betétiszámla-szolgáltatásokat nyújt.
+
+A biztosításforgalmazási szolgáltatást a Revolut Insurance Europe UAB nyújtja, amely a Litván Bank által engedélyezett biztosításközvetítői vállalkozás. Bejegyzett székhelye: Konstitucijos ave. 21B, Vilnius, 08130, Litván Köztársaság, regisztrációs száma: 305910164.
+
+A Revolut Ltd (cégjegyzékszám: 08804411) a Financial Conduct Authority engedélyével rendelkezik az Electronic Money Regulations 2011 nevű jogszabály értelmében (a cég referenciaszáma: 900562). Bejegyzett székhelye: 7 Westferry Circus, Canary Wharf, London, Anglia, E14 4HD. A biztosítással kapcsolatos termékek szolgáltatója a Revolut Travel Ltd, amely a Financial Conduct Authority engedélyével kínál biztosításértékesítési szolgáltatásokat (FCA-szám: 780586), valamint a Revolut Ltd, a Revolut Travel Ltd biztosításértékesítési szolgáltatások terén megbízott képviselője.
+
+A befektetési szolgáltatásokat az Európai Gazdasági Térség („EGT”) területén a Revolut Securities Europe UAB (regisztrációs cód: 305799582, cím: Konstitucijos ave. 21B, Vilnius, Litvánia, LT-08130) nyújtja, amelyet a litván jegybank brókercégként engedélyezett.
+
+HU
+Magyarország
+
+Magyar nyelv
+A weboldal használati feltételei
+Jogi megállapodások
+Panaszok
+Sérülékeny ügyfelek
+Adatvédelmi nyilatkozat jelentkezőknek
+Adatvédelem
+Personal Fees (Standard) | Revolut Magyarország

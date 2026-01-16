@@ -1,0 +1,21 @@
+Apfel
+laufen
+schön
+Computer
+Musik
+schnell
+Freund
+Stadt
+lernen
+glücklich
+Der Apfel fiel vom Baum.
+Sie läuft jeden Morgen gern.
+Es ist heute ein schöner Tag.
+Er hat einen neuen Computer gekauft.
+Musik macht mich glücklich.
+Er beendete seine Arbeit schnell.
+Mein Freund lebt in London.
+Die Stadt ist nachts sehr belebt.
+Ich möchte eine neue Sprache lernen.
+Sie ist mit ihren Ergebnissen zufrieden.
+
